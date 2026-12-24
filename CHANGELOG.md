@@ -1,5 +1,10 @@
 # Changelog
 
+## Thu, Dec 24 2026 (v1.3.0)
+
+- chore: upgrade dependencies to current compatible releases
+- chore: enable Turbopack and preserve design-system CSS Modules
+
 ## Thu, Apr 23 2026 (v1.2.1)
 
 - feat: update default days to 10 in page and journal components

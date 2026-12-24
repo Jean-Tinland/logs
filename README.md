@@ -84,8 +84,8 @@ npm run update
 
 ## Scripts
 
-- `npm run dev`: start development server on port `4015`
-- `npm run build`: production build
+- `npm run dev`: start the Turbopack development server on port `4015`
+- `npm run build`: create a production build with Turbopack
 - `npm run start`: start production server on port `4015`
 - `npm run lint`: run ESLint
 - `npm run launch`: install deps, build, and start/restart with pm2
