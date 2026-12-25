@@ -1,5 +1,10 @@
 # Changelog
 
+## Fri, Dec 25 2026 (v1.3.1)
+
+- fix: isolate the global reset from component styles in production builds
+- fix: let design-system dialogs and controls use the configured app font
+
 ## Thu, Dec 24 2026 (v1.3.0)
 
 - chore: upgrade dependencies to current compatible releases
